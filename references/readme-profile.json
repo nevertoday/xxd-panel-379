@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 379｜Dry-Brush Block Doodle: keeps the photograph and redraws its core subject on warm white as an unshaded even-weight black monoline outline floating over a single dry-brushed colour block with feathered edges. Line and colour stay separate: the block backs the drawing without filling its shapes, while the black line runs past its edges, pairing one vivid hue from the photo with warm white and black. Set centred and slightly low with wider headroom and bare margins, it carries a bold two-part hand-lettered shout of a concrete object, action or place straddling the block's top and bottom edges, two small centred dialogue lines below (simplified Chinese when used), and optional small English accents. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-379 or asks for a dry-brush block, monoline doodle or hand-lettered graphic from a photo.",
+  "short_description": "干刷色块线描：把照片主体画成等粗黑线，浮在一块干刷飞白亮色块上，配手写大字和对白",
+  "zh-CN": {
+    "name": "干刷色块线描",
+    "tagline": "把照片主体提炼成等粗黑线，浮在干刷飞白的亮色块上，配手写短标题和两行小对白。",
+    "look": "暖白底上，照片里的核心主体被提炼成去掉明暗的极简轮廓，用等粗的黑色单线描出。背后托着一块带干刷飞白边的单色色块，线与色彼此分开：色块只托底不填满形状，黑线浮在上面并越出色块边界；色相随照片而变，只取一个高纯鲜亮主色配暖白与黑，高调强对比，明朗松弛又俏皮。色块沿中轴略偏下压住重心，上方留白大于下方，空白处不加任何装饰。标题把照片里的具体物件、动作或地点喊成一句短话，不写感悟，用画线的同一支笔写成粗大字，拆成两段骑跨在色块上下沿，底部居中排两行小字对白，用中文时一律简体，旁侧也可并排英文小字作陪衬。",
+    "traits": [
+      "等粗黑色单线描",
+      "干刷飞白单色色块",
+      "线色分离托底不填形",
+      "暖白底高纯单主色",
+      "跨色块手写粗大字",
+      "底部两行小字对白"
+    ],
+    "good": [
+      "有具体物件或动作的日常照片：骑车兜风的人、举起的冰淇淋、伸进海水的手、插在玻璃瓶里的花",
+      "姿态和神情清楚的动物或人像：眯眼晒太阳的猫、闭眼迎着阳光的侧脸、闻花香的人",
+      "画面里有鲜亮主色或轻快氛围的时刻：晴空下的小物、日出云海前的身影，适合配一句喊出来的小标题和两行对白"
+    ],
+    "poor": [
+      "需要保留丰富明暗层次、真实材质或复杂满屏背景的照片，这里只留去掉明暗的极简轮廓",
+      "想用多色填满轮廓、严丝合缝上色或画出工整印刷字体的需求，这里色块只托底不填形，文字全是手写涂鸦感",
+      "想在空白处添小贴纸、边框装饰，或写长段抒情、哲理感悟的需求，这里留白干净，标题只喊具体物件、动作或地点"
+    ]
+  },
+  "en": {
+    "name": "Dry-Brush Block Doodle",
+    "tagline": "Turns your subject into an even black outline over a dry-brushed colour swipe, with bold handwritten words.",
+    "look": "On a warm white ground, the photo's core subject is distilled into a minimal outline stripped of shading and drawn in an even-weight black monoline. Behind it sits a single dry-brushed colour block with broken, feathered edges, kept separate from the linework: the block only backs the drawing and never fills its shapes, while the black line floats above and runs past its edges; the hue comes from the photo and changes with it, pairing one vivid, high-chroma colour with warm white and black for high-key contrast and a bright, relaxed, playful mood. The block sits centred and slightly low to anchor the weight, leaving more empty space at the top than at the bottom, with nothing decorative added to the blank areas. Hand-lettered with the same pen that draws the lines, the title shouts a concrete object, action or place from the photo as one short phrase with no reflective sayings, split into two bold parts straddling the block's top and bottom edges, with two small centred lines of dialogue underneath; Chinese, when used, is in simplified characters, and small English words may sit alongside as an accent.",
+    "traits": [
+      "Even-weight black monoline",
+      "Dry-brushed feathered colour block",
+      "Line-and-colour separation",
+      "One vivid hue on warm white",
+      "Split bold handwritten title",
+      "Two-line bottom dialogue"
+    ],
+    "good": [
+      "Everyday photos with a clear object or action: someone riding a bicycle, a hand holding an ice cream cone, a hand reaching into the sea, flowers in a glass vase",
+      "Animals or portraits with a clear pose or expression: a cat squinting in the sun, a sunlit profile with eyes closed, someone smelling flowers",
+      "Bright, lively moments with a vivid main colour: a small object against a clear sky, figures facing a sunrise sea of clouds, ready for a shouted title and a two-line exchange"
+    ],
+    "poor": [
+      "Photos that rely on rich shading, realistic textures or a dense full-frame background, since only an unshaded outline remains",
+      "Requests for multi-coloured fills that stay neatly inside the lines or tidy printed type, since the colour block only backs the drawing and all lettering is hand-drawn",
+      "Requests for stickers or ornaments in the margins, or long reflective sayings, since empty areas stay bare and the title only calls out a concrete thing, action or place"
+    ]
+  },
+  "ja": {
+    "name": "かすれ色面の線画",
+    "tagline": "写真の主役を均等な黒線で描き、かすれ縁の鮮やかな色面に浮かべて手書きの大字と対話を添えます。",
+    "look": "温かみのある白い地の上に、写真の中心となる主役を明暗を省いた簡潔な輪郭にまとめ、太さのそろった黒い単線で描きます。背後に敷くのは、かすれと飛白のある縁をもった単色のドライブラシ色面で、線と色を離して扱います。色面は背景として支えるだけで形の中を塗りつぶさず、黒い線がその上に浮かんで縁をはみ出し、色相は写真から取り出して写真ごとに変わり、鮮やかな高彩度の一色を温白と黒に組み合わせた明るくコントラストの強い配色で、朗らかで力の抜けた遊び心を伝えます。色面は中央の軸上でやや下寄りに置いて重心を支え、上の余白を下より広く取り、空白には飾りを一切足しません。文字は線を描いたのと同じペンで手書きし、写真の中の具体的な物や動作、場所を短いひと声のタイトルにして、しみじみした感想は書かず、太く大きな字を二段に分けて色面の上下の縁をまたがせ、下の中央に小さな二行の対話を並べます。中国語を使う場合は簡体字に統一し、脇に小さな英語を添えることもあります。",
+    "traits": [
+      "太さのそろった黒い単線",
+      "かすれ縁の単色ドライブラシ",
+      "形を塗らない線と色の分離",
+      "温白の地に鮮やかな一色",
+      "色面をまたぐ手書きの大字",
+      "下中央の小さな二行の対話"
+    ],
+    "good": [
+      "具体的な物や動作がある日常写真：自転車で走る人、掲げたアイスクリーム、海に伸ばす手、ガラス瓶の花",
+      "姿勢や表情がわかりやすい動物や人物：日なたで目を細める猫、日差しに目を閉じる横顔、花の香りをかぐ人",
+      "鮮やかな主色や軽やかな空気のある場面：青空の下の小物、雲海の朝日を見つめる人影など、短い呼びかけと二行の掛け合いが似合う写真"
+    ],
+    "poor": [
+      "豊かな明暗や写実的な質感、ぎっしり詰まった背景を残したい写真（明暗を省いた簡潔な輪郭だけになります）",
+      "複数の色で線の中まできっちり塗り分けたい、あるいは整った活字を使いたい場合（色面は下に敷くだけで、文字はすべて手書きの落書き調です）",
+      "余白に小さな飾りを散らしたい、あるいは長い感想や名言を入れたい場合（空白には何も足さず、題は具体的な物・動作・場所だけを声に出します）"
+    ]
+  },
+  "ko": {
+    "name": "마른 붓 색면 선화",
+    "tagline": "사진 속 주체를 고른 검은 선으로 그려 마른 붓 색면 위에 띄우고, 손글씨 큰 제목과 두 줄 대화를 얹습니다.",
+    "look": "따뜻한 흰 바탕 위에 사진의 핵심 주체를 명암 없는 간결한 윤곽으로 추려 굵기가 고른 검은 단선으로 그립니다. 뒤에는 마른 붓으로 쓸어 가장자리가 거칠게 트인 단색 색면 하나를 깔고 선과 색을 분리해 둡니다. 색면은 뒤를 받칠 뿐 모양 안을 채우지 않으며 검은 선이 그 위에 떠올라 색면 경계를 넘어가고, 색상은 사진에서 뽑아 사진마다 달라지며 채도 높은 선명한 주색 하나를 따뜻한 흰색과 검정에 맞춰 밝고 대비가 또렷하면서 명랑하고 느긋하고 장난스러운 느낌을 전합니다. 색면은 가운데 축에서 살짝 아래에 자리해 무게중심을 잡고, 위쪽 여백을 아래보다 넓게 두며 빈 공간에는 어떤 장식도 더하지 않습니다. 글자는 선을 그린 같은 펜으로 손글씨로 쓰는데, 사진 속 구체적인 사물이나 동작, 장소를 짧은 한마디로 외치는 제목으로 삼고 감상적인 문구는 쓰지 않으며, 굵고 큰 글씨를 두 부분으로 나눠 색면 위아래 가장자리에 걸치고 아래 가운데에는 작은 두 줄 대화를 놓습니다. 중국어를 쓸 때는 간체자로 통일하며 곁에 작은 영어 단어를 곁들일 수도 있습니다.",
+    "traits": [
+      "굵기가 고른 검은 단선",
+      "마른 붓 거친 테두리 단색 색면",
+      "안을 채우지 않는 선과 색의 분리",
+      "따뜻한 흰 바탕과 선명한 한 가지 주색",
+      "색면 위아래에 걸친 손글씨 큰 제목",
+      "하단 가운데 작은 두 줄 대화"
+    ],
+    "good": [
+      "구체적인 사물이나 동작이 있는 일상 사진: 자전거를 타는 사람, 들어 올린 아이스크림, 바다로 뻗은 손, 유리병에 꽂힌 꽃",
+      "자세와 표정이 또렷한 동물이나 인물: 햇볕에 눈을 가늘게 뜬 고양이, 햇살을 받으며 눈을 감은 옆얼굴, 꽃향기를 맡는 사람",
+      "선명한 주색이나 가벼운 분위기가 살아 있는 순간: 맑은 하늘 아래 작은 물건, 구름바다 일출 앞의 인물처럼 짧은 외침과 두 줄 대화가 어울리는 사진"
+    ],
+    "poor": [
+      "풍부한 명암, 사실적인 질감, 복잡한 배경 전체를 살려야 하는 사진(명암을 뺀 간결한 윤곽만 남습니다)",
+      "여러 색으로 윤곽 안을 빈틈없이 채우거나 반듯한 인쇄 글꼴을 원하는 경우(색면은 뒤를 받칠 뿐이고 글자는 모두 손글씨 낙서 느낌입니다)",
+      "여백에 장식 요소를 덧붙이거나 긴 감상, 교훈적인 문장을 넣고 싶은 경우(빈 공간은 비워 두고 제목은 구체적인 사물·동작·장소만 외칩니다)"
+    ]
+  },
+  "ar": {
+    "name": "رسم خطي فوق مسحة جافة",
+    "tagline": "يرسم العنصر الرئيسي بخط أسود متساوي السماكة فوق مسحة لون جافة، مع عنوان عريض بخط اليد وحوار من سطرين.",
+    "look": "على أرضية بيضاء دافئة، يُختزل العنصر الأساسي في الصورة إلى خط محيط بسيط خالٍ من التظليل، يُرسم بخط أسود أحادي متساوي السماكة. وخلفه تستقر كتلة لون واحدة بفرشاة جافة ذات حواف متكسّرة متلاشية، مع فصل واضح بين الخط واللون: فالكتلة تسند الرسم من الخلف ولا تملأ أشكاله، بينما يطفو الخط الأسود فوقها ويتجاوز حدودها؛ وتُستمد الدرجة اللونية من الصورة وتتغيّر بتغيّرها، لون رئيسي واحد زاهٍ عالي النقاء مع الأبيض الدافئ والأسود، بتباين قوي ومضيء ينقل إحساساً مشرقاً ومسترخياً ومرحاً. تتوسّط الكتلة المحور الرأسي مائلةً قليلاً إلى الأسفل لتثبيت التوازن، مع فراغ في الأعلى أوسع منه في الأسفل ومن دون إضافة أي زخارف إلى المساحات الفارغة. وتُكتب الكلمات بالقلم نفسه الذي رُسم به الخط: يلتقط العنوان شيئاً ملموساً أو فعلاً أو مكاناً من الصورة ويهتف به في جملة قصيرة بلا خواطر تأملية، بحروف عريضة كبيرة مقسومة إلى جزأين يمتدّان عبر الحافتين العلوية والسفلية للكتلة، وتحتها سطران صغيران متوسّطان من الحوار؛ وعند استخدام الصينية تُكتب بالحروف المبسّطة دائماً، ويمكن إرفاق كلمات إنجليزية صغيرة بجانبها لمجرّد المرافقة.",
+    "traits": [
+      "خط أسود أحادي متساوي السماكة",
+      "كتلة لون واحدة بفرشاة جافة",
+      "فصل الخط عن اللون من دون ملء الأشكال",
+      "لون زاهٍ واحد على أبيض دافئ",
+      "عنوان عريض بخط اليد يعبر حافتي الكتلة",
+      "حوار صغير من سطرين في الأسفل"
+    ],
+    "good": [
+      "صور يومية فيها شيء ملموس أو حركة واضحة: شخص يركب دراجة، يد ترفع مثلّجات، يد تمتد نحو البحر، زهور في مزهرية زجاجية",
+      "حيوانات أو وجوه بوضع وتعبير واضحين: قطة تغمض عينيها في الشمس، وجه جانبي مغمض العينين تحت الضوء، شخص يشمّ الزهور",
+      "لحظات مشرقة فيها لون بارز أو جوّ خفيف: غرض صغير أمام سماء صافية، ظلان أمام بحر من الغيوم عند الشروق، تناسب هتافاً قصيراً وحواراً من سطرين"
+    ],
+    "poor": [
+      "صور تعتمد على تدرجات الظلّ الغنية أو الملمس الواقعي أو الخلفية المزدحمة، إذ لا يبقى إلا خط محيط بسيط بلا تظليل",
+      "طلبات تريد تلويناً متعدد الألوان يلتزم بداخل الخطوط أو حروفاً مطبوعة منتظمة، فالكتلة تسند الرسم فقط والكتابة كلها بخط اليد العفوي",
+      "طلبات تريد إضافة ملصقات أو زخارف في الهوامش أو كتابة خواطر وتأملات طويلة، فالفراغ يبقى خالياً والعنوان يذكر شيئاً أو فعلاً أو مكاناً محدداً فقط"
+    ]
+  }
+}
