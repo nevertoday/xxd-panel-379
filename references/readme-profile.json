@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 379｜Dry-Brush Block Doodle: keeps the photograph and redraws its core subject on warm white as an unshaded even-weight black monoline outline floating over a single dry-brushed colour block with feathered edges. Line and colour stay separate: the block backs the drawing without filling its shapes, while the black line runs past its edges, pairing one vivid hue from the photo with warm white and black. Set centred and slightly low with wider headroom and bare margins, it carries a bold two-part hand-lettered shout of a concrete object, action or place straddling the block's top and bottom edges, two small centred dialogue lines below (simplified Chinese when used), and optional small English accents. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-379 or asks for a dry-brush block, monoline doodle or hand-lettered graphic from a photo.",
-  "short_description": "干刷色块线描：把照片主体画成等粗黑线，浮在一块干刷飞白亮色块上，配手写大字和对白",
+  "short_description": "亮色干刷痕·线色分离·文化衫图案：把照片主体画成等粗黑线，浮在一块干刷飞白亮色块上，配手写大字和对白",
   "zh-CN": {
-    "name": "干刷色块线描",
+    "name": "亮色干刷痕·线色分离·文化衫图案",
+    "old_name": "干刷色块线描",
+    "open": "想让照片像在跟你喊话吗？先横着扫一笔亮色打底，拿黑线把轮廓勾出来，上下再夹两行大字。",
+    "points": [
+      {
+        "title": "刷痕顺手涂了花",
+        "text": "一只手托着黄向日葵那张，手涂成了暖白，把背后的黄刷痕挡住了，花瓣却透出了这块黄。原本只用来打底的色块，有手挡着，又有花瓣透出来，顺手就成了花的颜色。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "不涂毛色，异瞳跳出来",
+        "text": "柯基那张，异瞳本来夹在黄白毛色和蓝背带中间，成品里既不画阴影也不涂毛色，连背带也只剩下了黑线。颜色省下来后，一只眼是黑圈白环套黑点，另一只是实心黑点。反差直接就跳了出来。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "新手常写「给线稿填亮色」，颜色就会老实呆在框里。要改就得写明「线色分离」，让单色干刷块只横在背后托底，不按着轮廓去填形，黑线也要探出色块边。",
+    "trick_prompt": "暖白底极简线描涂鸦，主体用等粗黑线勾轮廓、去明暗；背后横扫一块鲜亮干刷飞白色块托底，线色分离不填形，黑线局部探出色块边。",
+    "when": "动作舒展开、姿态也好认的生活照：奔跑的狗、举手的背影、抱板下海的人。",
     "tagline": "把照片主体提炼成等粗黑线，浮在干刷飞白的亮色块上，配手写短标题和两行小对白。",
     "look": "暖白底上，照片里的核心主体被提炼成去掉明暗的极简轮廓，用等粗的黑色单线描出。背后托着一块带干刷飞白边的单色色块，线与色彼此分开：色块只托底不填满形状，黑线浮在上面并越出色块边界；色相随照片而变，只取一个高纯鲜亮主色配暖白与黑，高调强对比，明朗松弛又俏皮。色块沿中轴略偏下压住重心，上方留白大于下方，空白处不加任何装饰。标题把照片里的具体物件、动作或地点喊成一句短话，不写感悟，用画线的同一支笔写成粗大字，拆成两段骑跨在色块上下沿，底部居中排两行小字对白，用中文时一律简体，旁侧也可并排英文小字作陪衬。",
     "traits": [
